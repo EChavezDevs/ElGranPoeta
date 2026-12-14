@@ -96,22 +96,11 @@ Instala las dependencias del proyecto:
 
 pip install -r requirements.txt
 
-Configura la base de datos en settings.py:
-
-DATABASES = {
-    'default': {
-        'ENGINE': 'django.db.backends.mysql',
-        'NAME': 'Libreria',
-        'USER': 'root',
-        'PASSWORD': '',
-        'HOST': 'localhost',
-        'PORT': '3306',
-    }
-}
+Configura las variables de entorno: copia Libreria_El_Gran_Poeta/.env.example como Libreria_El_Gran_Poeta/.env y completa los valores (clave secreta de Django y datos de conexión a MySQL).
 
 Ejecuta las migraciones:
 
-python manage.py makemigrations
+cd Libreria_El_Gran_Poeta
 python manage.py migrate
 
 Inicia el servidor:
